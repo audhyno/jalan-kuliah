@@ -4,6 +4,7 @@ import { useData } from '../lib/store';
 import { DEFAULT_SUBJECTS, makeSubjects, SUBJECT_PRESETS } from '../lib/defaults';
 import type { Grade } from '../lib/types';
 import { cn } from '../lib/utils';
+import { MadeBy } from './common';
 import { Button, Field, Input, Select } from './ui';
 
 export function Onboarding() {
@@ -146,6 +147,7 @@ export function Onboarding() {
             </div>
           </>
         )}
+        <MadeBy className="mt-5" />
       </div>
     </div>
   );

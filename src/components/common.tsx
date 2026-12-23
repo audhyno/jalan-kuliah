@@ -1,6 +1,19 @@
 import { useEffect, useState } from 'react';
 import { useData, useSubjectMap } from '../lib/store';
+import { cn } from '../lib/utils';
 import { Badge, Select } from './ui';
+
+/** Pembuat aplikasi: di bawah setiap halaman dan di layar selamat datang. */
+export function MadeBy({ className }: { className?: string }) {
+  return (
+    <p className={cn('text-center text-xs text-slate-500 dark:text-slate-400', className)}>
+      Dibuat oleh{' '}
+      <a href="https://audhyno.vercel.app" className="underline underline-offset-2" target="_blank" rel="noopener">
+        Dude Audhyno Danarto
+      </a>
+    </p>
+  );
+}
 
 export function SubjectSelect({ value, onChange, emptyLabel = 'Tanpa mapel', className }: { value?: string; onChange: (id?: string) => void; emptyLabel?: string; className?: string }) {
   const subjects = useData((s) => s.subjects);

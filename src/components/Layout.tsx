@@ -7,6 +7,7 @@ import { formatClock, MODE_LABEL, secondsLeft, useTimer } from '../lib/timer';
 import { useSync, syncNow } from '../lib/sync';
 import { useData } from '../lib/store';
 import { cn } from '../lib/utils';
+import { MadeBy } from './common';
 import { Kbd } from './ui';
 
 export function Logo({ compact }: { compact?: boolean }) {
@@ -250,6 +251,7 @@ export function Layout({ route, children }: { route: string; children: ReactNode
         <div key={route} className="anim-page mx-auto max-w-6xl px-4 pt-5 sm:px-6 lg:px-8 lg:pt-8">
           {children}
         </div>
+        <MadeBy className="px-4 pt-10" />
       </main>
       <BottomNav route={route} />
       <MenuSheet route={route} />
